@@ -1,0 +1,15 @@
+{
+    "name": "tag-and-mp3tag.khmelyauskas",
+    "description": "Attach album arts, write track title or edit MP3 ID3 Tags",
+    "architecture": "@CLICK_ARCH@",
+    "title": "Tag & Tag",
+    "hooks": {
+        "tag-and-mp3tag": {
+            "apparmor": "tag-and-mp3tag.apparmor",
+            "desktop":  "tag-and-mp3tag.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "JasonWalt Bab@ <mardimusa8@gmail.com>",
+    "framework" : "@CLICK_FRAMEWORK@"
+}

@@ -1,0 +1,7 @@
+[Desktop Entry]
+_Name=Tag & Tag
+Exec=tag-and-mp3tag %U
+Icon=assets/logo.svg
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
